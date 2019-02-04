@@ -2,7 +2,7 @@ Some of the sites/packages using `tld`:
 
 - [Adobe](https://github.com/adobe/Marinus) - The [Marinus](https://github.com/adobe/Marinus) NodeJS UI and the supporting Python analysis scripts.
 - [Netflix](https://github.com/Netflix/lemur) - [Lemur Certificate Manager](https://github.com/Netflix/lemur) - x.509 certificate orchestration framework.
-- [Mozilla](https://webtap.princeton.edu/) - [OpenWPM](https://github.com/mozilla/OpenWPM) - A web privacy measurement framework.
+- [Mozilla](https://github.com/mozilla/OpenWPM) - [OpenWPM](https://github.com/mozilla/OpenWPM) - A web privacy measurement framework.
 - [OpenStack Poppy](https://github.com/openstack/poppy) - CDN for Your Cloud.
 - [Photon](https://github.com/s0md3v/Photon) - Incredibly fast crawler designed for OSINT.
 - [pyload](https://pyload.net/) - Free and Open Source download manager written in Python and designed to be extremely lightweight, easily extensible and fully manageable via web.
