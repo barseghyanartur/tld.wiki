@@ -4,6 +4,7 @@ Some of the sites/packages using `tld`:
 - [Netflix](https://github.com/Netflix/lemur) - [Lemur Certificate Manager](https://github.com/Netflix/lemur) - x.509 certificate orchestration framework.
 - [OpenStack Poppy](https://github.com/openstack/poppy) - CDN for Your Cloud.
 - [Photon](https://github.com/s0md3v/Photon) - Incredibly fast crawler designed for OSINT.
+- [pyload](https://pyload.net/) - Free and Open Source download manager written in Python and designed to be extremely lightweight, easily extensible and fully manageable via web.
 - [PeeringDB](https://peeringdb.com/) - PeeringDB facilitates the exchange of information related to Peering.
 - [XSStrike](https://somdev.me/XSStrike/) - Most Advanced XSS Detection Suite.
 - [ReconSpider](https://reconspider.com/) - Most Advanced Open Source Intelligence (OSINT) Framework for scanning IP Address, Emails, Websites, Organizations.
