@@ -1,6 +1,6 @@
 Some of the sites/packages using `tld`:
 
-- [Adobe](https://github.com/adobe/Marinus): The [Marinus](https://github.com/adobe/Marinus) NodeJS UI and the supporting Python analysis scripts and the [Python SDK](https://github.com/adobe/target-python-sdk).
+- [Adobe](https://github.com/adobe/Marinus): The [Marinus](https://github.com/adobe/Marinus) NodeJS UI and the supporting Python analysis scripts and the [Adobe Target Python SDK](https://github.com/adobe/target-python-sdk).
 - [Netflix](https://github.com/Netflix/lemur): [Lemur Certificate Manager](https://github.com/Netflix/lemur) - x.509 certificate orchestration framework.
 - [Mozilla](https://github.com/mozilla/OpenWPM): [OpenWPM](https://github.com/mozilla/OpenWPM) - A web privacy measurement framework, [splice](https://github.com/mozilla/splice) - Firefox Tiles Ingestion, Validation and Reporting tool.
 - [The Apache Software Foundation](https://www.apache.org/): [Apache Spot](https://github.com/apache/incubator-spot) - Software for leveraging insights from flow and packet analysis.
